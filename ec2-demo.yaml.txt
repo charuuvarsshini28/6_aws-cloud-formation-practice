@@ -1,0 +1,17 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: CloudFormation template to launch an EC2 instance
+
+Resources:
+
+  DemoEC2Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      InstanceType: t3.micro
+      KeyName: sydppk
+      ImageId: ami-063de59b6f72408ef
+      SecurityGroupIds:
+        - sg-0aad0d14cd70f2aea
+
+      Tags:
+        - Key: Name
+          Value: Demo-Instance
